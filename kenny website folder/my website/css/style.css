@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Raleway", sans-serif;
+}
+.container {
+    margin: 0px 100px;
+}
+.topbar {
+    padding: 50px 50px;
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    font-size: 13px;
+    z-index: 1;
+    /* background-color: black; */
+    justify-content: space-between;
+}
+.topbar .element {
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 30rem;
+}
+.topbar .element a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    /* margin-left: 60px;
+    padding-right: 40x; */
+}
+.topbar .logo a {
+    color: white;
+    margin-top: 25px;
+    font-size: 20px;
+    margin-left: 30px;
+}
+.topbar .element ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.topbar .element ul li a {
+    font-size: 13px;
+    color: rgba(255, 255, 255, .5);
+}
+.topbar .element ul li a:hover {
+    color: white;
+    transition: .2s ease-in;
+}
+.topbar .element ul li {
+    position: relative;
+}
+.topbar .element ul .active::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -10px;
+}
+.topbar .element ul .active a {
+    color: #ffffff;
+}
+.bg {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    background: url(../images/bg_3.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    justify-content: center;
+    align-content: center;
+    /* overflow: hidden; */
+}
+.bg .text {
+    font-size: 75px;
+    margin-top: 300px;
+    justify-self: center;
+    text-transform: capitalize;
+    color: white;
+    text-align: center;
+}
+.bg .text h1 {
+    font-size: 75px;
+    /* margin-top: -250px; */
+    padding-bottom: 20px;
+}
+.bg .text h5 {
+    opacity: 1;
+     color: #ffffffb3;
+     padding-bottom: 30px;
+     font-weight: 300;
+     font-size: 20px;
+}
+.bg .text a {
+    border: 1px solid white;
+    padding: 15px 30px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+    /* transition: .2s ease; */
+}    
+.bg .text a:hover {
+    color: black;
+    background-color: white;
+}
+.about {
+    padding: 30px 0px;
+    background-color: white;
+    margin-top: 850px;
+    position: absolute;
+}
+.about .element {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+.about .text {
+    margin-left: 10rem;
+}
+.about .text h4 {
+    font-size: 16px;
+    font-family:  "Raleway", sans-serif;
+    text-transform: uppercase;
+    color: #d4d4d4;
+    letter-spacing: .5em;
+    font-weight: 300; 
+}
+.about .text h2 {
+    color: black;
+    font-size: 3.5rem;
+    font-weight: 300;
+    font-family: "Playfair Display", serif;
+    line-height: 1.1;
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+.about .text p {
+    margin-top: 0px;
+    margin-bottom: 1.5rem;
+    font-size: 16px;
+    font-family: "Raleway", sans-serif;
+    color: #b8b8b8;
+    line-height: 1.6;
+}
+.about .text a {
+    border: 2px solid #ccc;
+    padding: 14px 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #999999;
+    font-size: 16px;
+}
+.about .text a:hover {
+    color: #ffffff;
+    background-color: #fda403;
+    transition: .2s ease-in;
+}
+.about .images img {
+    width: 100%;
+    height: 50vh;
+}
+.offer {
+    width: 100%;
+    height: 80vh;
+    padding: 192px 0px;
+    background-color: #f8f9fa;
+    margin-top: 1400px;
+    position: absolute;
+    /* display: flex; */
+    justify-content: center;
+}
+.offer .element {
+   display: flex;
+    /* justify-content: space-between; */
+    justify-self: center;
+    text-align: center;
+    padding-left: 420px;
+}
+.offer .text h4 {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: .5em;
+    color: #d4d4d4;
+    font-family: "Raleway", sans-serif;
+    font-weight: 300;
+    text-align: center;
+    /* justify-self: center; */
+}
+.offer .text h2 {
+    font-size: 3.5rem;
+    font-weight: 300;
+    line-height: 1.1;
+    color: black;
+    font-family: "Playfair Display", serif;
+    margin-bottom: .5em;
+    text-align: center;
+}
+.offer .text p {
+    font-size: 20px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 300;
+    color: #b8b8b8;
+    margin: 0px 0px 16px;
+    text-align: center;
+},.offer .element .card {
+    width: 360px;
+    margin-right: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 3fr));
+    box-sizing: border-box;
+}
